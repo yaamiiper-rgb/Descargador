@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer accent circle containing the download action icon -->
+    <path
+        android:fillColor="#1E293B"
+        android:fillAlpha="0.4"
+        android:pathData="M54,18 C71.12,18 85,31.88 85,49 C85,66.12 71.12,80 54,80 C36.88,80 23,66.12 23,49 C23,31.88 36.88,18 54,18 Z" />
+
+    <!-- Vector Download Arrow and Basin -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M54,28 L54,58 M42,48 L54,60 L66,48" />
+
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M35,68 L73,68" />
+</vector>

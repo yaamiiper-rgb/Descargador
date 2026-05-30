@@ -1,0 +1,6 @@
+{
+  "name": "Descargador",
+  "description": "Descargador de videos en formato MP4 de YouTube, TikTok, Facebook e Instagram, y descargador de audios MP3 de YouTube.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
